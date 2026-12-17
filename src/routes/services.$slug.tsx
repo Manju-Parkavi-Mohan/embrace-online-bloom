@@ -243,7 +243,7 @@ function ServicePage() {
                       </div>
 
                       <Button asChild variant="accent" size="lg" className="mt-5 w-full">
-                        <a href="https://adl.apaarr.com/products" target="_blank" rel="noopener noreferrer">
+                        <a href="https://test.adlautomotive.com/products" target="_blank" rel="noopener noreferrer">
                           Explore the ADL Store
                           <ArrowUpRight aria-hidden="true" />
                         </a>
