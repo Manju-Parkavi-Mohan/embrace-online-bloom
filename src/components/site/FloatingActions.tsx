@@ -25,13 +25,13 @@ export function FloatingActions({ consultHref = "/contact" }: { consultHref?: st
         className={cn(
           "fixed right-5 z-40 flex flex-col items-end gap-3 transition-[bottom] duration-500 sm:right-8",
           // keep the stack clear of the full-width consultation bar below lg
-          show
-            ? "bottom-[calc(5.25rem+env(safe-area-inset-bottom))] lg:bottom-8"
-            : "bottom-5 lg:bottom-8",
+          show ? "bottom-[calc(5.25rem+env(safe-area-inset-bottom))] lg:bottom-8" : "bottom-5 lg:bottom-8",
         )}
       >
         <a
           href={SITE.storefront.url}
+          target="_blank"
+          rel="noopener noreferrer"
           aria-label={`Shop at ${SITE.storefront.name}`}
           className={cn(
             "group flex h-13 items-center overflow-hidden rounded-full bg-accent text-accent-foreground shadow-lifted transition-all duration-500 hover:-translate-y-0.5",
