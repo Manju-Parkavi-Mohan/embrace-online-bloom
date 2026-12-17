@@ -55,13 +55,15 @@ export function AdlStore() {
               <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
                 <a
                   href={SITE.storefront.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="font-semibold text-accent underline underline-offset-4 transition-colors hover:brightness-125"
                 >
                   {SITE.storefront.name}
                 </a>{" "}
-                is the online store of AutoDome, where workshops, fleets, and technicians can buy
-                diagnostic tools, ECU hardware, heavy-duty vehicle parts, and workshop equipment
-                directly — with the same technical support behind every order.
+                is the online store of AutoDome, where workshops, fleets, and technicians can buy diagnostic tools, ECU
+                hardware, heavy-duty vehicle parts, and workshop equipment directly — with the same technical support
+                behind every order.
               </p>
 
               <ul className="mt-10 space-y-5">
@@ -71,12 +73,8 @@ export function AdlStore() {
                       <point.Icon className="size-5" aria-hidden="true" />
                     </span>
                     <div>
-                      <p className="font-display text-base font-bold text-foreground">
-                        {point.title}
-                      </p>
-                      <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                        {point.body}
-                      </p>
+                      <p className="font-display text-base font-bold text-foreground">{point.title}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{point.body}</p>
                     </div>
                   </li>
                 ))}
@@ -84,7 +82,7 @@ export function AdlStore() {
 
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
                 <Button asChild variant="hero" size="lg" className="w-full sm:w-auto">
-                  <a href={SITE.storefront.url}>
+                  <a href={SITE.storefront.url} target="_blank" rel="noopener noreferrer">
                     Visit ADL Automotive Store
                     <ArrowRight className="size-4" aria-hidden="true" />
                   </a>
@@ -107,11 +105,11 @@ export function AdlStore() {
               Buy Truck Diagnostic Tools &amp; Software at {SITE.storefront.name}
             </h2>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Browse professional diagnostic tools, parts, and workshop equipment with AutoDome
-              technical support behind every order.
+              Browse professional diagnostic tools, parts, and workshop equipment with AutoDome technical support behind
+              every order.
             </p>
             <Button asChild variant="light" size="lg" className="mt-6 w-full sm:w-auto">
-              <a href={SITE.storefront.url}>
+              <a href={SITE.storefront.url} target="_blank" rel="noopener noreferrer">
                 Visit the {SITE.storefront.name} store
                 <ArrowRight aria-hidden="true" />
               </a>
