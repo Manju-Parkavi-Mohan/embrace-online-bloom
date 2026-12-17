@@ -113,7 +113,12 @@ export function SiteFooter() {
           <p>© {new Date().getFullYear()} AutoDome. All rights reserved.</p>
           <p className="font-semibold tracking-wide text-primary-foreground/80">
             Online store:{" "}
-            <a href={SITE.storefront.url} className="text-primary-foreground hover:underline">
+            <a
+              href={SITE.storefront.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary-foreground hover:underline"
+            >
               {SITE.storefront.name}
             </a>
           </p>
