@@ -43,10 +43,11 @@ export function StorePopup() {
             Buy Truck Diagnostic Tools &amp; Software at {SITE.storefront.name}
           </DialogTitle>
           <DialogDescription className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            Browse professional diagnostic tools, parts, and workshop equipment with AutoDome technical support behind every order.
+            Browse professional diagnostic tools, parts, and workshop equipment with AutoDome technical support behind
+            every order.
           </DialogDescription>
           <Button asChild variant="light" size="lg" className="mt-6 w-full sm:w-auto">
-            <a href={SITE.storefront.url}>
+            <a href={SITE.storefront.url} target="_blank" rel="noopener noreferrer">
               Visit the {SITE.storefront.name} store
               <ArrowRight aria-hidden="true" />
             </a>
